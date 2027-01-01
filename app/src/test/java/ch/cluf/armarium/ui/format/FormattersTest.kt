@@ -19,6 +19,16 @@ class FormattersTest {
     }
 
     @Test
+    fun `formatPriceGrouped inserts space thousands separators`() {
+        assertEquals("1 234.00 CHF", Formatters.formatPriceGrouped(1234.0, "CHF"))
+        assertEquals("25.00 CHF", Formatters.formatPriceGrouped(25.0, "CHF"))
+        assertEquals("1 234 567.50 EUR", Formatters.formatPriceGrouped(1234567.5, "EUR"))
+        assertEquals("0.00 USD", Formatters.formatPriceGrouped(0.0, "USD"))
+        assertEquals("1 234.00", Formatters.formatPriceGrouped(1234.0, null))
+        assertNull(Formatters.formatPriceGrouped(null, "CHF"))
+    }
+
+    @Test
     fun `formatSharePrice omits decimals for whole amounts`() {
         assertEquals("25 CHF", Formatters.formatSharePrice(25.0, "CHF"))
         assertEquals("25.50 CHF", Formatters.formatSharePrice(25.5, "CHF"))

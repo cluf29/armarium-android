@@ -1,0 +1,1 @@
+Armarium 1.1.0: nuevo inventario PDF para el seguro — prendas en propiedad, cantidades, valores de compra y precios pedidos por moneda, agrupados por armario y zona, para compartir o imprimir desde Android.

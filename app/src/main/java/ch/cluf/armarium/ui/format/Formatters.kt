@@ -76,6 +76,26 @@ object Formatters {
         return if (cur != null) "$amount $cur" else amount
     }
 
+    /** "1 234.00 CHF" (space-grouped thousands) or null when no price. */
+    fun formatPriceGrouped(price: Double?, currency: String?): String? {
+        if (price == null) return null
+        val formatted = String.format(Locale.ROOT, "%.2f", price)
+        val negative = formatted.startsWith("-")
+        val digits = if (negative) formatted.substring(1) else formatted
+        val integerPart = digits.substringBefore('.')
+        val fractionPart = digits.substringAfter('.', "")
+        val grouped = buildString {
+            for (index in integerPart.indices) {
+                if (index > 0 && (integerPart.length - index) % 3 == 0) append(' ')
+                append(integerPart[index])
+            }
+        }
+        val amount = (if (negative) "-" else "") + grouped +
+            if (fractionPart.isEmpty()) "" else ".$fractionPart"
+        val cur = currency?.trim()?.takeIf { it.isNotEmpty() }
+        return if (cur != null) "$amount $cur" else amount
+    }
+
     /** Compact share caption price: 25.0 -> "25 CHF", 25.5 -> "25.50 CHF". */
     fun formatSharePrice(price: Double, currency: String?): String {
         val amount = if (price % 1.0 == 0.0) {

@@ -352,4 +352,30 @@
     <string name="settings_support_intro">Armarium es gratuito y de código abierto. Puede apoyar su desarrollo.</string>
     <string name="settings_support_button">Apoyar Armarium</string>
     <string name="settings_browser_error">No hay ningún navegador disponible</string>
+
+    <!-- PDF inventory export -->
+    <string name="settings_export_section">Inventario PDF</string>
+    <string name="settings_export_intro">Genere un inventario A4 de su armario para su seguro: prendas en propiedad, armarios y zonas, cantidades y precios de compra y pedidos conocidos. El PDF se crea en su dispositivo y luego se comparte o guarda con la aplicación que elija.</string>
+    <string name="settings_export_pdf_button">Inventario (PDF)</string>
+    <string name="pdf_exporting">Generando el PDF…</string>
+    <string name="pdf_share_chooser">Compartir el inventario</string>
+    <string name="pdf_share_subject">Inventario del armario Armarium</string>
+    <string name="pdf_empty_message">No hay prendas en propiedad que listar</string>
+    <string name="pdf_title">Inventario del armario</string>
+    <string name="pdf_kpi_owned">En propiedad</string>
+    <string name="pdf_kpi_locations">Armarios / zonas</string>
+    <string name="pdf_kpi_locations_value">%1$d / %2$d</string>
+    <string name="pdf_kpi_purchase">Valor de compra conocido</string>
+    <string name="pdf_kpi_asking">Precio pedido</string>
+    <string name="pdf_col_item">Prenda</string>
+    <string name="pdf_col_qty">Cant.</string>
+    <string name="pdf_col_purchase">Precio de compra</string>
+    <string name="pdf_col_asking">Precio pedido</string>
+    <string name="pdf_total">Total</string>
+    <string name="pdf_subtotal">Subtotal</string>
+    <string name="pdf_value_note">Solo se tienen en cuenta las prendas con un precio indicado.</string>
+    <string name="pdf_page_pattern">Página %1$d / %2$d</string>
+    <string name="pdf_footer_pattern">Armarium · Inventario del armario · %1$s</string>
+    <string name="pdf_empty_title">No hay prendas en propiedad</string>
+    <string name="pdf_empty_body">Añada prendas a su inventario para generar un PDF.</string>
 </resources>

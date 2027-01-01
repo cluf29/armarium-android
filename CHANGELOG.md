@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2027-01-01
+
+### Added
+
+- **Inventory PDF for insurance** (Settings → Inventory PDF): generates a
+  local A4 report of owned items — quantities, purchase value and asking
+  price per currency, grouped by wardrobe and zone — and opens Android's
+  share sheet to send or print it. No network, no permission; the file is
+  written to the app's cache before sharing.
+
 ## [1.0.0] - 2027-01-01
 
 ### Added

@@ -352,4 +352,30 @@
     <string name="settings_support_intro">Armarium is free and open source. You can support its development.</string>
     <string name="settings_support_button">Support Armarium</string>
     <string name="settings_browser_error">No browser available</string>
+
+    <!-- PDF inventory export -->
+    <string name="settings_export_section">PDF inventory</string>
+    <string name="settings_export_intro">Generate an A4 inventory of your wardrobe for your insurer: owned items, wardrobes and areas, quantities and known purchase and asking prices. The PDF is created on your device, then shared or saved through the app of your choice.</string>
+    <string name="settings_export_pdf_button">Inventory (PDF)</string>
+    <string name="pdf_exporting">Generating PDF…</string>
+    <string name="pdf_share_chooser">Share inventory</string>
+    <string name="pdf_share_subject">Armarium wardrobe inventory</string>
+    <string name="pdf_empty_message">No owned items to list</string>
+    <string name="pdf_title">Wardrobe inventory</string>
+    <string name="pdf_kpi_owned">Owned</string>
+    <string name="pdf_kpi_locations">Wardrobes / areas</string>
+    <string name="pdf_kpi_locations_value">%1$d / %2$d</string>
+    <string name="pdf_kpi_purchase">Known purchase value</string>
+    <string name="pdf_kpi_asking">Asking price</string>
+    <string name="pdf_col_item">Item</string>
+    <string name="pdf_col_qty">Qty</string>
+    <string name="pdf_col_purchase">Purchase price</string>
+    <string name="pdf_col_asking">Asking price</string>
+    <string name="pdf_total">Total</string>
+    <string name="pdf_subtotal">Subtotal</string>
+    <string name="pdf_value_note">Only items with a recorded price are included in the value.</string>
+    <string name="pdf_page_pattern">Page %1$d / %2$d</string>
+    <string name="pdf_footer_pattern">Armarium · Wardrobe inventory · %1$s</string>
+    <string name="pdf_empty_title">No owned items</string>
+    <string name="pdf_empty_body">Add items to your inventory to generate a PDF.</string>
 </resources>

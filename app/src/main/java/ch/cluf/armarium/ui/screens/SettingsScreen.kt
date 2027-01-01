@@ -40,6 +40,7 @@ import ch.cluf.armarium.AppContainer
 import ch.cluf.armarium.BuildConfig
 import ch.cluf.armarium.R
 import ch.cluf.armarium.core.Currencies
+import ch.cluf.armarium.data.pdf.InventoryPdfExporter
 import ch.cluf.armarium.settings.AppLanguage
 import ch.cluf.armarium.settings.AppLocale
 import ch.cluf.armarium.settings.ThemeMode
@@ -70,6 +71,10 @@ fun SettingsScreen(container: AppContainer, nav: AppNav) {
     var backupBusy by remember { mutableStateOf(false) }
     var backupBusyLabel by remember { mutableStateOf<String?>(null) }
     var pendingImportUri by remember { mutableStateOf<Uri?>(null) }
+    var pdfExporting by remember { mutableStateOf(false) }
+    val pdfExporter = remember(context, language) {
+        InventoryPdfExporter(context, container.repository)
+    }
 
     val genericError = stringResource(R.string.error_generic)
     val currencyInvalid = stringResource(R.string.settings_currency_invalid)
@@ -79,6 +84,7 @@ fun SettingsScreen(container: AppContainer, nav: AppNav) {
     val exportDoneMsg = stringResource(R.string.settings_export_done)
     val importDoneMsg = stringResource(R.string.settings_import_done)
     val browserError = stringResource(R.string.settings_browser_error)
+    val pdfEmptyMsg = stringResource(R.string.pdf_empty_message)
 
     fun saveCurrency(raw: String) {
         val normalized = Currencies.normalize(raw)
@@ -99,6 +105,28 @@ fun SettingsScreen(container: AppContainer, nav: AppNav) {
             context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
         } catch (_: Throwable) {
             nav.showMessage(browserError)
+        }
+    }
+
+    fun exportInventoryPdf() {
+        if (pdfExporting) return
+        pdfExporting = true
+        scope.launch {
+            try {
+                val report = withContext(Dispatchers.IO) { pdfExporter.buildReport() }
+                if (report.isEmpty) {
+                    nav.showMessage(pdfEmptyMsg)
+                    return@launch
+                }
+                val file = withContext(Dispatchers.IO) { pdfExporter.export(report) }
+                context.startActivity(pdfExporter.shareIntent(file))
+            } catch (c: CancellationException) {
+                throw c
+            } catch (t: Throwable) {
+                nav.showMessage(t.message ?: genericError)
+            } finally {
+                pdfExporting = false
+            }
         }
     }
 
@@ -300,6 +328,35 @@ fun SettingsScreen(container: AppContainer, nav: AppNav) {
                     text = stringResource(R.string.settings_import_hint),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+
+        Card(modifier = Modifier.fillMaxWidth()) {
+            Column(
+                modifier = Modifier.fillMaxWidth().padding(12.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.settings_export_section),
+                    style = MaterialTheme.typography.titleMedium,
+                )
+                Text(
+                    text = stringResource(R.string.settings_export_intro),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                if (pdfExporting) {
+                    LinearProgressIndicator(modifier = Modifier.fillMaxWidth())
+                }
+                OutlinedAccentButton(
+                    text = stringResource(
+                        if (pdfExporting) R.string.pdf_exporting
+                        else R.string.settings_export_pdf_button,
+                    ),
+                    onClick = { exportInventoryPdf() },
+                    modifier = Modifier.fillMaxWidth(),
+                    enabled = !pdfExporting,
                 )
             }
         }

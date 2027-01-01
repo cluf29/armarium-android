@@ -31,6 +31,8 @@ description: |
     items not worn for 12 months and sales history
   • Local backup: export and import a zip archive (data and photos) without
     network
+  • Inventory PDF for insurance: A4 report of owned items with values per
+    currency, grouped by wardrobe and zone, shared or printed through Android
   • French (default), English, German, Italian and Spanish interface, with an
     in-app language selector; light, dark or system theme
 

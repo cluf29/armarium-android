@@ -1,5 +1,6 @@
 package ch.cluf.armarium.ui.format
 
+import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import ch.cluf.armarium.R
@@ -13,41 +14,42 @@ import ch.cluf.armarium.data.model.ItemCondition
 import ch.cluf.armarium.data.model.ItemStatus
 import ch.cluf.armarium.settings.ThemeMode
 
+@StringRes
+fun categoryLabelRes(category: Category): Int = when (category) {
+    Category.T_SHIRT -> R.string.cat_tshirt
+    Category.SHIRT -> R.string.cat_shirt
+    Category.SWEATER -> R.string.cat_sweater
+    Category.HOODIE -> R.string.cat_hoodie
+    Category.PANTS -> R.string.cat_pants
+    Category.JEANS -> R.string.cat_jeans
+    Category.SHORTS -> R.string.cat_shorts
+    Category.SKIRT -> R.string.cat_skirt
+    Category.DRESS -> R.string.cat_dress
+    Category.JACKET -> R.string.cat_jacket
+    Category.COAT -> R.string.cat_coat
+    Category.SUIT -> R.string.cat_suit
+    Category.UNDERWEAR -> R.string.cat_underwear
+    Category.SOCKS -> R.string.cat_socks
+    Category.PAJAMAS -> R.string.cat_pajamas
+    Category.SPORT -> R.string.cat_sport
+    Category.SWIMSUIT -> R.string.cat_swimsuit
+    Category.SHOES -> R.string.cat_shoes
+    Category.BOOTS -> R.string.cat_boots
+    Category.SNEAKERS -> R.string.cat_sneakers
+    Category.SANDALS -> R.string.cat_sandals
+    Category.BAG -> R.string.cat_bag
+    Category.BELT -> R.string.cat_belt
+    Category.SCARF -> R.string.cat_scarf
+    Category.HAT -> R.string.cat_hat
+    Category.GLOVES -> R.string.cat_gloves
+    Category.JEWELRY -> R.string.cat_jewelry
+    Category.WATCH -> R.string.cat_watch
+    Category.GLASSES -> R.string.cat_glasses
+    Category.OTHER -> R.string.cat_other
+}
+
 @Composable
-fun categoryLabel(category: Category): String = stringResource(
-    when (category) {
-        Category.T_SHIRT -> R.string.cat_tshirt
-        Category.SHIRT -> R.string.cat_shirt
-        Category.SWEATER -> R.string.cat_sweater
-        Category.HOODIE -> R.string.cat_hoodie
-        Category.PANTS -> R.string.cat_pants
-        Category.JEANS -> R.string.cat_jeans
-        Category.SHORTS -> R.string.cat_shorts
-        Category.SKIRT -> R.string.cat_skirt
-        Category.DRESS -> R.string.cat_dress
-        Category.JACKET -> R.string.cat_jacket
-        Category.COAT -> R.string.cat_coat
-        Category.SUIT -> R.string.cat_suit
-        Category.UNDERWEAR -> R.string.cat_underwear
-        Category.SOCKS -> R.string.cat_socks
-        Category.PAJAMAS -> R.string.cat_pajamas
-        Category.SPORT -> R.string.cat_sport
-        Category.SWIMSUIT -> R.string.cat_swimsuit
-        Category.SHOES -> R.string.cat_shoes
-        Category.BOOTS -> R.string.cat_boots
-        Category.SNEAKERS -> R.string.cat_sneakers
-        Category.SANDALS -> R.string.cat_sandals
-        Category.BAG -> R.string.cat_bag
-        Category.BELT -> R.string.cat_belt
-        Category.SCARF -> R.string.cat_scarf
-        Category.HAT -> R.string.cat_hat
-        Category.GLOVES -> R.string.cat_gloves
-        Category.JEWELRY -> R.string.cat_jewelry
-        Category.WATCH -> R.string.cat_watch
-        Category.GLASSES -> R.string.cat_glasses
-        Category.OTHER -> R.string.cat_other
-    },
-)
+fun categoryLabel(category: Category): String = stringResource(categoryLabelRes(category))
 
 @Composable
 fun categoryFamilyLabel(family: CategoryFamily): String = stringResource(
@@ -65,16 +67,17 @@ fun categoryFamilyLabel(family: CategoryFamily): String = stringResource(
     },
 )
 
+@StringRes
+fun conditionLabelRes(condition: ItemCondition): Int = when (condition) {
+    ItemCondition.NEW -> R.string.condition_new
+    ItemCondition.GREAT -> R.string.condition_great
+    ItemCondition.GOOD -> R.string.condition_good
+    ItemCondition.FAIR -> R.string.condition_fair
+    ItemCondition.TO_REPAIR -> R.string.condition_to_repair
+}
+
 @Composable
-fun conditionLabel(condition: ItemCondition): String = stringResource(
-    when (condition) {
-        ItemCondition.NEW -> R.string.condition_new
-        ItemCondition.GREAT -> R.string.condition_great
-        ItemCondition.GOOD -> R.string.condition_good
-        ItemCondition.FAIR -> R.string.condition_fair
-        ItemCondition.TO_REPAIR -> R.string.condition_to_repair
-    },
-)
+fun conditionLabel(condition: ItemCondition): String = stringResource(conditionLabelRes(condition))
 
 @Composable
 fun itemStatusLabel(status: ItemStatus): String = stringResource(

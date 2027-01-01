@@ -1,0 +1,1 @@
+Armarium 1.1.0: neuer Inventar-PDF-Bericht für die Versicherung — eigene Kleidungsstücke, Mengen, Kaufwerte und Wunschpreise pro Währung, gruppiert nach Schrank und Bereich, zum Teilen oder Drucken über Android.

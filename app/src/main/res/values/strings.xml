@@ -352,4 +352,30 @@
     <string name="settings_support_intro">Armarium est gratuit et open source. Vous pouvez soutenir son développement.</string>
     <string name="settings_support_button">Soutenir Armarium</string>
     <string name="settings_browser_error">Aucun navigateur disponible</string>
+
+    <!-- PDF inventory export -->
+    <string name="settings_export_section">Inventaire PDF</string>
+    <string name="settings_export_intro">Générez un inventaire A4 de votre garde-robe pour votre assurance : vêtements possédés, armoires et zones, quantités, prix d’achat et prix demandés connus. Le PDF est créé sur votre appareil, puis partagé ou enregistré par l’application de votre choix.</string>
+    <string name="settings_export_pdf_button">Inventaire (PDF)</string>
+    <string name="pdf_exporting">Génération du PDF…</string>
+    <string name="pdf_share_chooser">Partager l’inventaire</string>
+    <string name="pdf_share_subject">Inventaire garde-robe Armarium</string>
+    <string name="pdf_empty_message">Aucun vêtement possédé à inventorier</string>
+    <string name="pdf_title">Inventaire garde-robe</string>
+    <string name="pdf_kpi_owned">Possédés</string>
+    <string name="pdf_kpi_locations">Armoires / zones</string>
+    <string name="pdf_kpi_locations_value">%1$d / %2$d</string>
+    <string name="pdf_kpi_purchase">Valeur d’achat connue</string>
+    <string name="pdf_kpi_asking">Prix demandé</string>
+    <string name="pdf_col_item">Vêtement</string>
+    <string name="pdf_col_qty">Qté</string>
+    <string name="pdf_col_purchase">Prix d’achat</string>
+    <string name="pdf_col_asking">Prix demandé</string>
+    <string name="pdf_total">Total</string>
+    <string name="pdf_subtotal">Sous-total</string>
+    <string name="pdf_value_note">Seuls les vêtements dont le prix est renseigné sont comptabilisés.</string>
+    <string name="pdf_page_pattern">Page %1$d / %2$d</string>
+    <string name="pdf_footer_pattern">Armarium · Inventaire garde-robe · %1$s</string>
+    <string name="pdf_empty_title">Aucun vêtement possédé</string>
+    <string name="pdf_empty_body">Ajoutez des vêtements à votre inventaire pour générer un PDF.</string>
 </resources>

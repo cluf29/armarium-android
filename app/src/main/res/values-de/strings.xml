@@ -352,4 +352,30 @@
     <string name="settings_support_intro">Armarium ist kostenlos und Open Source. Sie können die Entwicklung unterstützen.</string>
     <string name="settings_support_button">Armarium unterstützen</string>
     <string name="settings_browser_error">Kein Browser verfügbar</string>
+
+    <!-- PDF inventory export -->
+    <string name="settings_export_section">PDF-Inventar</string>
+    <string name="settings_export_intro">Erstellen Sie ein A4-Inventar Ihrer Garderobe für Ihre Versicherung: Kleidungsstücke im Besitz, Schränke und Bereiche, Mengen sowie bekannte Kauf- und Wunschpreise. Das PDF wird auf Ihrem Gerät erstellt und anschließend über eine App Ihrer Wahl geteilt oder gespeichert.</string>
+    <string name="settings_export_pdf_button">Inventar (PDF)</string>
+    <string name="pdf_exporting">PDF wird erstellt…</string>
+    <string name="pdf_share_chooser">Inventar teilen</string>
+    <string name="pdf_share_subject">Armarium Garderobeninventar</string>
+    <string name="pdf_empty_message">Keine Kleidungsstücke im Besitz</string>
+    <string name="pdf_title">Garderobeninventar</string>
+    <string name="pdf_kpi_owned">Im Besitz</string>
+    <string name="pdf_kpi_locations">Schränke / Bereiche</string>
+    <string name="pdf_kpi_locations_value">%1$d / %2$d</string>
+    <string name="pdf_kpi_purchase">Bekannter Kaufwert</string>
+    <string name="pdf_kpi_asking">Wunschpreis</string>
+    <string name="pdf_col_item">Kleidungsstück</string>
+    <string name="pdf_col_qty">Menge</string>
+    <string name="pdf_col_purchase">Kaufpreis</string>
+    <string name="pdf_col_asking">Wunschpreis</string>
+    <string name="pdf_total">Gesamt</string>
+    <string name="pdf_subtotal">Zwischensumme</string>
+    <string name="pdf_value_note">Nur Kleidungsstücke mit hinterlegtem Preis werden berücksichtigt.</string>
+    <string name="pdf_page_pattern">Seite %1$d / %2$d</string>
+    <string name="pdf_footer_pattern">Armarium · Garderobeninventar · %1$s</string>
+    <string name="pdf_empty_title">Keine Kleidungsstücke im Besitz</string>
+    <string name="pdf_empty_body">Fügen Sie Kleidungsstücke zu Ihrem Inventar hinzu, um ein PDF zu erstellen.</string>
 </resources>

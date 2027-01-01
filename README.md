@@ -51,6 +51,10 @@ tracking. Android backup is disabled. Open source under **AGPL-3.0-only**.
   (`manifest.json`, `data.json`, `photos/`) through the system file picker — no
   network, no permission — and restores it after full validation and explicit
   confirmation.
+- **Inventory PDF for insurance**: Settings → Inventory PDF generates a
+  local A4 report of owned items (quantities, purchase value and asking price
+  per currency, grouped by wardrobe and zone) and opens Android's share
+  sheet to send or print it.
 - **Settings**: default currency (CHF, EUR, USD, GBP or a custom 3-letter
   code), theme (System / Light / Dark), language (System, Français, English,
   Deutsch, Italiano, Español), local backup, About and a Revolut support

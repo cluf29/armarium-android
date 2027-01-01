@@ -1,0 +1,1 @@
+Armarium 1.1.0: new Inventory PDF report for insurance — owned items, quantities, purchase values and asking prices per currency, grouped by wardrobe and zone, to share or print through Android.

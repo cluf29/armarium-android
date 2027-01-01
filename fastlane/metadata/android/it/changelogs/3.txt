@@ -1,0 +1,1 @@
+Armarium 1.1.0: nuovo inventario PDF per l'assicurazione — capi posseduti, quantità, valori d'acquisto e prezzi richiesti per valuta, raggruppati per armadio e zona, da condividere o stampare tramite Android.

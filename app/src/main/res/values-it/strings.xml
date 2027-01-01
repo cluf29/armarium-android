@@ -352,4 +352,30 @@
     <string name="settings_support_intro">Armarium è gratuito e open source. Può sostenerne lo sviluppo.</string>
     <string name="settings_support_button">Sostieni Armarium</string>
     <string name="settings_browser_error">Nessun browser disponibile</string>
+
+    <!-- PDF inventory export -->
+    <string name="settings_export_section">Inventario PDF</string>
+    <string name="settings_export_intro">Generi un inventario A4 del suo guardaroba per l’assicurazione: capi posseduti, armadi e zone, quantità e prezzi d’acquisto e richiesti noti. Il PDF viene creato sul dispositivo, poi condiviso o salvato tramite l’app che preferisce.</string>
+    <string name="settings_export_pdf_button">Inventario (PDF)</string>
+    <string name="pdf_exporting">Generazione del PDF…</string>
+    <string name="pdf_share_chooser">Condividi l’inventario</string>
+    <string name="pdf_share_subject">Inventario del guardaroba Armarium</string>
+    <string name="pdf_empty_message">Nessun capo posseduto da elencare</string>
+    <string name="pdf_title">Inventario del guardaroba</string>
+    <string name="pdf_kpi_owned">Posseduti</string>
+    <string name="pdf_kpi_locations">Armadi / zone</string>
+    <string name="pdf_kpi_locations_value">%1$d / %2$d</string>
+    <string name="pdf_kpi_purchase">Valore d’acquisto noto</string>
+    <string name="pdf_kpi_asking">Prezzo richiesto</string>
+    <string name="pdf_col_item">Capo</string>
+    <string name="pdf_col_qty">Qtà</string>
+    <string name="pdf_col_purchase">Prezzo d’acquisto</string>
+    <string name="pdf_col_asking">Prezzo richiesto</string>
+    <string name="pdf_total">Totale</string>
+    <string name="pdf_subtotal">Subtotale</string>
+    <string name="pdf_value_note">Sono conteggiati solo i capi con un prezzo inserito.</string>
+    <string name="pdf_page_pattern">Pagina %1$d / %2$d</string>
+    <string name="pdf_footer_pattern">Armarium · Inventario del guardaroba · %1$s</string>
+    <string name="pdf_empty_title">Nessun capo posseduto</string>
+    <string name="pdf_empty_body">Aggiunga capi all’inventario per generare un PDF.</string>
 </resources>
