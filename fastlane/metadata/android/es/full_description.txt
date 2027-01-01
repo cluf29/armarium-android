@@ -1,0 +1,15 @@
+Armarium es un gestor de armario autónomo para Android: sabe qué tienes, cuánto vale y dónde está guardado, sin cuenta ni servidor. La aplicación funciona totalmente sin conexión y no pide ningún permiso de red.
+
+• Inventario completo: nombre, categoría, marca, talla, color, material, estado, estaciones, cuidado, cantidad y situación (en propiedad, en venta, vendido, regalado, perdido, descartado)
+• Almacenaje: varios armarios con sus zonas (perchero, estante, cajón, caja) y contadores por zona y por armario; las prendas sin zona se agrupan en «Sin ubicación»
+• Compra, valor y venta: fecha, precio, moneda y tienda de compra; precio pedido; fecha, precio, moneda y canal de venta — varias monedas (CHF por defecto, EUR, USD, GBP…), totales por moneda, sin conversión
+• Varias fotos por prenda, hechas con la cámara o elegidas de la galería; la primera foto es la portada
+• Diario de uso: botón «Puesto hoy» en la ficha, contador, última fecha y coste por uso (precio de compra ÷ número de usos)
+• Búsqueda y filtros: texto, categoría, estado, estación, armario, marca, talla; orden por nombre, fecha, precio o número de usos
+• Compartir por WhatsApp: desde la ficha, el botón «Compartir» abre el menú de compartir de Android con la foto y un texto predefinido (nombre y marca, talla, estado, precio pedido) — luego elige el estado o un contacto
+• Estadísticas: totales por moneda, reparto por categoría, prendas más usadas, prendas sin usar desde hace 12 meses e historial de ventas
+• Copia de seguridad local: exportación e importación de un archivo zip (datos y fotos) donde elijas, sin red
+
+Tus datos se quedan en tu teléfono. Sin publicidad, sin análisis, sin cuenta, sin rastreo, y la copia de seguridad de Android está desactivada. La aplicación no pide el permiso de Internet: no puede acceder a la red.
+
+Idiomas: francés (por defecto) e inglés; alemán, italiano y español previstos antes de la versión 1.0.0. Tema claro, oscuro o del sistema. Software libre bajo licencia AGPL-3.0-only.

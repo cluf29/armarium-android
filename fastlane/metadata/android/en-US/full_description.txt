@@ -1,0 +1,15 @@
+Armarium is a standalone wardrobe manager for Android: know what you own, what it is worth and where it is stored, without an account or a server. The app works fully offline and requests no network permission.
+
+• Full inventory: name, category, brand, size, colour, material, condition, seasons, care, quantity and status (owned, for sale, sold, gifted, lost, discarded)
+• Storage: several wardrobes with their zones (hanging, shelf, drawer, box) and counters per zone and wardrobe
+• Purchase, value and sale: purchase date, price, currency and shop; asking price; sale date, price, currency and channel — multiple currencies (CHF default, EUR, USD, GBP…), totals per currency, no conversion
+• Multiple photos per item, taken with the camera or picked from the gallery; the first photo is the cover
+• Wear journal: "Worn today" button on the item, wear count, last worn date and cost per wear (purchase price ÷ wear count)
+• Search and filters: text, category, status, season, wardrobe, brand, size; sort by name, date, price or wear count
+• WhatsApp sharing: from an item, the Share button opens Android's share sheet with the photo and a pre-filled caption (name and brand, size, condition, asking price) — then pick Status or a contact
+• Statistics: totals per currency, breakdown by category, most worn items, items not worn for 12 months and sales history
+• Local backup: export and import a zip archive (data and photos) wherever you choose, no network
+
+Your data stays on your phone. No ads, no analytics, no account, no tracking, and Android backup is disabled. The app does not request the Internet permission, so it cannot reach the network.
+
+Languages: French (default) and English; German, Italian and Spanish planned before 1.0.0. Light, dark or system theme. Open source under AGPL-3.0-only.

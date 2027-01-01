@@ -1,0 +1,38 @@
+name: Armarium
+summary: Standalone wardrobe manager, offline inventory and resale
+repository: https://github.com/cluf29/armarium-android
+license: AGPL-3.0-only
+tags:
+  - wardrobe
+  - closet
+  - clothes
+  - inventory
+  - resale
+  - offline
+description: |
+  Armarium is a standalone Android wardrobe manager: know what you own, what
+  it is worth and where it is stored, without an account or a server.
+
+  • Full inventory: name, category, brand, size, colour, material, condition,
+    seasons, care, quantity and status
+  • Storage: several wardrobes with their zones (hanging, shelf, drawer, box)
+    and counters per zone and wardrobe
+  • Purchase, value and sale: purchase date, price, currency and shop; asking
+    price; sale date, price, currency and channel — multiple currencies with
+    totals per currency, no conversion
+  • Multiple photos per item (camera or gallery); the first photo is the cover
+  • Wear journal: "Worn today" button, wear count, last worn date and cost per
+    wear
+  • Search and filters: text, category, status, season, wardrobe, brand, size;
+    sort by name, date, price or wear count
+  • WhatsApp sharing: share a photo and a pre-filled caption (name and brand,
+    size, condition, asking price) through the Android share sheet
+  • Statistics: totals per currency, breakdown by category, most worn items,
+    items not worn for 12 months and sales history
+  • Local backup: export and import a zip archive (data and photos) without
+    network
+  • French (default) and English interface; light, dark or system theme
+
+  No ads, no analytics, no account, no data collection, no INTERNET
+  permission. Open source under AGPL-3.0.
+metadata_sources: [fastlane, github]

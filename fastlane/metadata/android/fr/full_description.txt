@@ -1,0 +1,15 @@
+Armarium est une application Android autonome de gestion de garde-robe : sachez ce que vous possédez, ce que cela vaut et où c'est rangé, sans compte ni serveur. L'application fonctionne entièrement hors ligne et ne demande aucune permission réseau.
+
+• Inventaire complet : nom, catégorie, marque, taille, couleur, matière, état, saisons, entretien, quantité et statut (possédé, à vendre, vendu, donné, perdu, jeté)
+• Rangement : plusieurs armoires avec leurs zones (penderie, étagère, tiroir, boîte) et compteurs par zone et par armoire ; les vêtements sans zone sont regroupés dans « Sans emplacement »
+• Achat, valeur et vente : date, prix, devise et lieu d'achat ; prix demandé ; date, prix, devise et canal de vente — plusieurs devises (CHF par défaut, EUR, USD, GBP…), totaux par devise, sans conversion
+• Plusieurs photos par vêtement, prises avec l'appareil photo ou choisies dans la galerie ; la première photo sert de couverture
+• Journal de port : bouton « Porté aujourd'hui » sur la fiche, compteur, dernière date et coût par port (prix d'achat ÷ nombre de ports)
+• Recherche et filtres : texte, catégorie, statut, saison, armoire, marque, taille ; tris par nom, date, prix ou nombre de ports
+• Partage WhatsApp : depuis la fiche, le bouton « Partager » ouvre le menu de partage Android avec la photo et une légende pré-remplie (nom et marque, taille, état, prix demandé) — choisissez ensuite le statut ou un contact
+• Statistiques : totaux par devise, répartition par catégorie, vêtements les plus portés, vêtements non portés depuis 12 mois et historique des ventes
+• Sauvegarde locale : export et import d'une archive zip (données et photos) rangée où vous voulez, sans réseau
+
+Vos données restent sur votre téléphone. Aucune publicité, aucune analyse, aucun compte, aucun pistage, et la sauvegarde Android est désactivée. L'application ne demande pas la permission Internet : elle ne peut pas accéder au réseau.
+
+Langues : français (par défaut) et anglais ; allemand, italien et espagnol prévus avant la version 1.0.0. Thème clair, sombre ou système. Logiciel libre sous licence AGPL-3.0-only.

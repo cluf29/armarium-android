@@ -1,0 +1,15 @@
+Armarium ist eine eigenständige Kleiderschrank-Verwaltung für Android: Behalte den Überblick, was du besitzt, was es wert ist und wo es aufbewahrt wird – ohne Konto und ohne Server. Die App funktioniert vollständig offline und verlangt keine Netzwerkberechtigung.
+
+• Vollständiges Inventar: Name, Kategorie, Marke, Größe, Farbe, Material, Zustand, Jahreszeiten, Pflege, Menge und Status (im Besitz, zu verkaufen, verkauft, verschenkt, verloren, entsorgt)
+• Aufbewahrung: mehrere Schränke mit ihren Bereichen (Kleiderstange, Regal, Schublade, Kiste) und Zählern pro Bereich und Schrank; Stücke ohne Bereich erscheinen unter „Nicht verstaut"
+• Kauf, Wert und Verkauf: Kaufdatum, Preis, Währung und Geschäft; Wunschpreis; Verkaufsdatum, Preis, Währung und Kanal – mehrere Währungen (CHF als Standard, EUR, USD, GBP …), Summen pro Währung, ohne Umrechnung
+• Mehrere Fotos pro Kleidungsstück, aufgenommen mit der Kamera oder aus der Galerie gewählt; das erste Foto ist das Titelbild
+• Tragetagebuch: Schaltfläche „Heute getragen" auf dem Eintrag, Zähler, letztes Tragedatum und Kosten pro Tragen (Kaufpreis ÷ Anzahl Tragen)
+• Suche und Filter: Text, Kategorie, Status, Jahreszeit, Schrank, Marke, Größe; Sortierung nach Name, Datum, Preis oder Tragehäufigkeit
+• Teilen über WhatsApp: Auf einem Eintrag öffnet die Schaltfläche „Teilen" das Android-Teilen-Menü mit Foto und vorausgefüllter Bildunterschrift (Name und Marke, Größe, Zustand, Wunschpreis) – wähle dann Status oder einen Kontakt
+• Statistiken: Summen pro Währung, Aufteilung nach Kategorie, meistgetragene Stücke, seit 12 Monaten nicht getragene Stücke und Verkaufshistorie
+• Lokale Sicherung: Export und Import eines ZIP-Archivs (Daten und Fotos) an einen Ort deiner Wahl, ohne Netzwerk
+
+Deine Daten bleiben auf deinem Telefon. Keine Werbung, keine Analyse, kein Konto, kein Tracking, und die Android-Sicherung ist deaktiviert. Die App fordert keine Internet-Berechtigung an und kann daher nicht auf das Netzwerk zugreifen.
+
+Sprachen: Französisch (Standard) und Englisch; Deutsch, Italienisch und Spanisch sind vor Version 1.0.0 geplant. Helles, dunkles oder System-Design. Freie Software unter AGPL-3.0-only.
