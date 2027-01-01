@@ -5,7 +5,7 @@ import ch.cluf.armarium.core.Currencies
 
 /**
  * App preferences stored in SharedPreferences (`armarium_prefs`):
- * `defaultCurrency` (ISO code, default CHF) and `themeMode`.
+ * `defaultCurrency` (ISO code, default CHF), `themeMode` and `language`.
  * No secret is stored in v1 (standalone app, no Nextcloud link).
  */
 class AppPrefs(context: Context) {
@@ -31,9 +31,17 @@ class AppPrefs(context: Context) {
             prefs.edit().putString(KEY_THEME_MODE, value.name).apply()
         }
 
+    /** User-selected interface language (default: follow system). */
+    var language: AppLanguage
+        get() = AppLanguagePreferences.resolve(prefs.getString(KEY_LANGUAGE, null))
+        set(value) {
+            prefs.edit().putString(KEY_LANGUAGE, value.name).apply()
+        }
+
     companion object {
         const val PREFS_NAME = "armarium_prefs"
         const val KEY_DEFAULT_CURRENCY = "default_currency"
         const val KEY_THEME_MODE = "theme_mode"
+        const val KEY_LANGUAGE = "language"
     }
 }

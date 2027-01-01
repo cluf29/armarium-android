@@ -15,7 +15,7 @@ import javax.xml.parsers.DocumentBuilderFactory
  */
 class I18nParityTest {
 
-    private val locales = listOf("en")
+    private val locales = listOf("en", "de", "it", "es")
 
     private fun resDir(): File {
         val candidates = listOf(File("src/main/res"), File("app/src/main/res"))

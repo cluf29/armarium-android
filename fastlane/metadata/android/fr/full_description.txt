@@ -12,4 +12,4 @@ Armarium est une application Android autonome de gestion de garde-robe : sachez 
 
 Vos données restent sur votre téléphone. Aucune publicité, aucune analyse, aucun compte, aucun pistage, et la sauvegarde Android est désactivée. L'application ne demande pas la permission Internet : elle ne peut pas accéder au réseau.
 
-Langues : français (par défaut) et anglais ; allemand, italien et espagnol prévus avant la version 1.0.0. Thème clair, sombre ou système. Logiciel libre sous licence AGPL-3.0-only.
+Langues : français (par défaut), anglais, allemand, italien et espagnol, avec sélecteur de langue dans les réglages. Thème clair, sombre ou système. Logiciel libre sous licence AGPL-3.0-only.

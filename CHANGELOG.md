@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.0.0] - 2027-01-01
+
+### Added
+
+- **German, Italian and Spanish interface**: the whole app is now translated
+  into five languages — French (default), English, German, Italian and
+  Spanish — including the default wardrobe and zone names.
+- **In-app language selector** (Settings → Appearance): follow the system
+  language (or the Android 13+ per-app language) or force one of the five
+  languages; the choice is applied immediately.
+
 ## [0.1.0] - 2027-01-01
 
 ### Added

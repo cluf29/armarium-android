@@ -11,6 +11,7 @@ import ch.cluf.armarium.data.db.ArmariumDb
 import ch.cluf.armarium.data.model.CompartmentKind
 import ch.cluf.armarium.data.photo.PhotoStore
 import ch.cluf.armarium.data.repo.ArmariumRepository
+import ch.cluf.armarium.settings.AppLocale
 import ch.cluf.armarium.settings.AppPrefs
 import ch.cluf.armarium.settings.ThemeMode
 
@@ -29,15 +30,24 @@ class AppContainer private constructor(context: Context) {
     /** Localized default names, resolved from resources at call time. */
     private val defaultLabels: DefaultLabels = object : DefaultLabels {
         override val defaultWardrobeName: String
-            get() = appContext.getString(R.string.default_wardrobe_name)
+            get() = localizedContext().getString(R.string.default_wardrobe_name)
 
-        override fun compartmentName(kind: CompartmentKind, indexOneBased: Int): String = when (kind) {
-            CompartmentKind.HANGING -> appContext.getString(R.string.default_hanging_name)
-            CompartmentKind.SHELF -> appContext.getString(R.string.default_shelf_name, indexOneBased)
-            CompartmentKind.DRAWER -> appContext.getString(R.string.default_drawer_name, indexOneBased)
-            CompartmentKind.BOX -> appContext.getString(R.string.default_box_name, indexOneBased)
-            CompartmentKind.OTHER -> appContext.getString(R.string.default_other_name, indexOneBased)
+        override fun compartmentName(kind: CompartmentKind, indexOneBased: Int): String {
+            val res = when (kind) {
+                CompartmentKind.HANGING -> R.string.default_hanging_name
+                CompartmentKind.SHELF -> R.string.default_shelf_name
+                CompartmentKind.DRAWER -> R.string.default_drawer_name
+                CompartmentKind.BOX -> R.string.default_box_name
+                CompartmentKind.OTHER -> R.string.default_other_name
+            }
+            return if (kind == CompartmentKind.HANGING) {
+                localizedContext().getString(res)
+            } else {
+                localizedContext().getString(res, indexOneBased)
+            }
         }
+
+        private fun localizedContext() = AppLocale.localizedContext(appContext)
     }
 
     val repository: ArmariumRepository = ArmariumRepository(db, prefs, photoStore, defaultLabels)

@@ -323,6 +323,13 @@
     <string name="settings_theme_system">Système</string>
     <string name="settings_theme_light">Clair</string>
     <string name="settings_theme_dark">Sombre</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_system">Système</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_german">Deutsch</string>
+    <string name="settings_language_italian">Italiano</string>
+    <string name="settings_language_spanish">Español</string>
     <string name="settings_backup_section">Sauvegarde</string>
     <string name="settings_backup_intro">Exportez ou restaurez toutes vos données dans un fichier zip local.</string>
     <string name="settings_export_button">Exporter la sauvegarde</string>

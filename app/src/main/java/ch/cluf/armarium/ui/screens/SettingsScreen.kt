@@ -40,10 +40,14 @@ import ch.cluf.armarium.AppContainer
 import ch.cluf.armarium.BuildConfig
 import ch.cluf.armarium.R
 import ch.cluf.armarium.core.Currencies
+import ch.cluf.armarium.settings.AppLanguage
+import ch.cluf.armarium.settings.AppLocale
 import ch.cluf.armarium.settings.ThemeMode
 import ch.cluf.armarium.ui.AppNav
 import ch.cluf.armarium.ui.components.DangerButton
 import ch.cluf.armarium.ui.components.OutlinedAccentButton
+import ch.cluf.armarium.ui.components.SelectField
+import ch.cluf.armarium.ui.components.SelectOption
 import ch.cluf.armarium.ui.format.themeModeLabel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
@@ -61,6 +65,7 @@ fun SettingsScreen(container: AppContainer, nav: AppNav) {
     val prefs = container.prefs
 
     var selectedCurrency by remember { mutableStateOf(prefs.defaultCurrency) }
+    var language by remember { mutableStateOf(AppLocale.currentLanguage(context)) }
     var customCurrency by remember { mutableStateOf("") }
     var backupBusy by remember { mutableStateOf(false) }
     var backupBusyLabel by remember { mutableStateOf<String?>(null) }
@@ -221,6 +226,19 @@ fun SettingsScreen(container: AppContainer, nav: AppNav) {
                         )
                     }
                 }
+                SelectField(
+                    label = stringResource(R.string.settings_language),
+                    selectedLabel = stringResource(language.labelRes),
+                    options = AppLanguage.entries.map { option ->
+                        SelectOption(option, stringResource(option.labelRes))
+                    },
+                    onSelect = { option ->
+                        if (option != language) {
+                            language = option
+                            AppLocale.apply(context, option)
+                        }
+                    },
+                )
             }
         }
 

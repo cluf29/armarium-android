@@ -1,0 +1,1 @@
+Armarium 1.0.0 : toute l'interface est désormais disponible en allemand, italien et espagnol, en plus du français et de l'anglais, avec un nouveau sélecteur de langue dans les réglages (suivre la langue du système ou en imposer une des cinq).

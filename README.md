@@ -52,10 +52,11 @@ tracking. Android backup is disabled. Open source under **AGPL-3.0-only**.
   network, no permission — and restores it after full validation and explicit
   confirmation.
 - **Settings**: default currency (CHF, EUR, USD, GBP or a custom 3-letter
-  code), theme (System / Light / Dark), local backup, About and a Revolut
-  support link.
-- **Languages**: French (default) and English; German, Italian and Spanish are
-  planned before 1.0.0. User-visible strings are externalized (see
+  code), theme (System / Light / Dark), language (System, Français, English,
+  Deutsch, Italiano, Español), local backup, About and a Revolut support
+  link.
+- **Languages**: French (default), English, German, Italian and Spanish, with
+  an in-app language selector. User-visible strings are externalized (see
   [`docs/i18n.md`](docs/i18n.md)).
 
 ## Architecture

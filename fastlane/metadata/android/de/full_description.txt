@@ -12,4 +12,4 @@ Armarium ist eine eigenständige Kleiderschrank-Verwaltung für Android: Behalte
 
 Deine Daten bleiben auf deinem Telefon. Keine Werbung, keine Analyse, kein Konto, kein Tracking, und die Android-Sicherung ist deaktiviert. Die App fordert keine Internet-Berechtigung an und kann daher nicht auf das Netzwerk zugreifen.
 
-Sprachen: Französisch (Standard) und Englisch; Deutsch, Italienisch und Spanisch sind vor Version 1.0.0 geplant. Helles, dunkles oder System-Design. Freie Software unter AGPL-3.0-only.
+Sprachen: Französisch (Standard), Englisch, Deutsch, Italienisch und Spanisch, mit Sprachauswahl in der App. Helles, dunkles oder System-Design. Freie Software unter AGPL-3.0-only.

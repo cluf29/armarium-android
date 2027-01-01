@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Armarium</string>
+
+    <!-- Default localized names (used by the data layer) -->
+    <string name="default_wardrobe_name">Meine Garderobe</string>
+    <string name="default_hanging_name">Kleiderstange</string>
+    <string name="default_shelf_name">Regal %1$d</string>
+    <string name="default_drawer_name">Schublade %1$d</string>
+    <string name="default_box_name">Box %1$d</string>
+    <string name="default_other_name">Bereich %1$d</string>
+
+    <!-- Navigation -->
+    <string name="nav_inventory">Inventar</string>
+    <string name="nav_wardrobes">Schränke</string>
+    <string name="nav_stats">Statistiken</string>
+    <string name="nav_settings">Einstellungen</string>
+
+    <!-- Common actions -->
+    <string name="action_add">Hinzufügen</string>
+    <string name="action_add_compartment">Bereich hinzufügen</string>
+    <string name="action_apply">Anwenden</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_clear">Leeren</string>
+    <string name="action_close">Schließen</string>
+    <string name="action_confirm">Bestätigen</string>
+    <string name="action_create">Erstellen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_delete_item">Kleidungsstück löschen</string>
+    <string name="action_delete_photo">Foto löschen</string>
+    <string name="action_edit">Bearbeiten</string>
+    <string name="action_edit_compartment">Bereich bearbeiten</string>
+    <string name="action_edit_wardrobe">Schrank bearbeiten</string>
+    <string name="action_mark_discarded">Entsorgt</string>
+    <string name="action_mark_for_sale">Zum Verkauf anbieten</string>
+    <string name="action_mark_gifted">Verschenkt</string>
+    <string name="action_mark_lost">Verloren</string>
+    <string name="action_mark_sold">Als verkauft markieren</string>
+    <string name="action_move_down">Nach unten</string>
+    <string name="action_move_left">Nach links</string>
+    <string name="action_move_right">Nach rechts</string>
+    <string name="action_move_up">Nach oben</string>
+    <string name="action_pick_gallery">Galerie</string>
+    <string name="action_reset_filters">Zurücksetzen</string>
+    <string name="action_restore_owned">Wiederherstellen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_saving">Wird gespeichert…</string>
+    <string name="action_share">Teilen</string>
+    <string name="action_take_photo">Kamera</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_more">Weitere Optionen</string>
+    <string name="cd_photo">Foto</string>
+    <string name="cd_sort">Sortieren</string>
+    <string name="cd_status">Status</string>
+
+    <!-- Categories -->
+    <string name="cat_tshirt">T-Shirt</string>
+    <string name="cat_shirt">Hemd</string>
+    <string name="cat_sweater">Pullover</string>
+    <string name="cat_hoodie">Kapuzenpullover</string>
+    <string name="cat_pants">Hose</string>
+    <string name="cat_jeans">Jeans</string>
+    <string name="cat_shorts">Shorts</string>
+    <string name="cat_skirt">Rock</string>
+    <string name="cat_dress">Kleid</string>
+    <string name="cat_jacket">Jacke</string>
+    <string name="cat_coat">Mantel</string>
+    <string name="cat_suit">Anzug</string>
+    <string name="cat_underwear">Unterwäsche</string>
+    <string name="cat_socks">Socken</string>
+    <string name="cat_pajamas">Pyjama</string>
+    <string name="cat_sport">Sport</string>
+    <string name="cat_swimsuit">Badekleidung</string>
+    <string name="cat_shoes">Schuhe</string>
+    <string name="cat_boots">Stiefel</string>
+    <string name="cat_sneakers">Sneaker</string>
+    <string name="cat_sandals">Sandalen</string>
+    <string name="cat_bag">Tasche</string>
+    <string name="cat_belt">Gürtel</string>
+    <string name="cat_scarf">Schal</string>
+    <string name="cat_hat">Hut</string>
+    <string name="cat_gloves">Handschuhe</string>
+    <string name="cat_jewelry">Schmuck</string>
+    <string name="cat_watch">Armbanduhr</string>
+    <string name="cat_glasses">Brille</string>
+    <string name="cat_other">Sonstiges</string>
+
+    <!-- Category families -->
+    <string name="family_tops">Oberteile</string>
+    <string name="family_bottoms">Unterteile</string>
+    <string name="family_dresses">Kleider</string>
+    <string name="family_outerwear">Jacken und Mäntel</string>
+    <string name="family_underwear_socks">Unterwäsche und Socken</string>
+    <string name="family_sleep">Schlafbekleidung</string>
+    <string name="family_sport">Sport</string>
+    <string name="family_shoes">Schuhe</string>
+    <string name="family_accessories">Accessoires</string>
+    <string name="family_other">Sonstiges</string>
+
+    <!-- Conditions -->
+    <string name="condition_new">Neu</string>
+    <string name="condition_great">Sehr guter Zustand</string>
+    <string name="condition_good">Guter Zustand</string>
+    <string name="condition_fair">Akzeptabel</string>
+    <string name="condition_to_repair">Zu reparieren</string>
+
+    <!-- Statuses -->
+    <string name="status_owned">Im Besitz</string>
+    <string name="status_for_sale">Zu verkaufen</string>
+    <string name="status_sold">Verkauft</string>
+    <string name="status_gifted">Verschenkt</string>
+    <string name="status_lost">Verloren</string>
+    <string name="status_discarded">Entsorgt</string>
+
+    <!-- Compartment kinds -->
+    <string name="kind_hanging">Kleiderstange</string>
+    <string name="kind_shelf">Regal</string>
+    <string name="kind_drawer">Schublade</string>
+    <string name="kind_box">Box</string>
+    <string name="kind_other">Sonstiges</string>
+
+    <!-- Seasons -->
+    <string name="season_spring">Frühling</string>
+    <string name="season_summer">Sommer</string>
+    <string name="season_autumn">Herbst</string>
+    <string name="season_winter">Winter</string>
+    <string name="season_all">Alle Jahreszeiten</string>
+    <string name="season_none">Nicht angegeben</string>
+
+    <!-- Sizes -->
+    <string name="size_one_size">Einheitsgröße</string>
+
+    <!-- Generic errors -->
+    <string name="error_date_invalid">Ungültiges Datum (JJJJ-MM-TT)</string>
+    <string name="error_generic">Ein Fehler ist aufgetreten</string>
+    <string name="error_max_photos">Maximal 10 Fotos pro Kleidungsstück</string>
+    <string name="error_name_required">Name ist erforderlich</string>
+    <string name="error_photo_read">Bild konnte nicht gelesen werden</string>
+    <string name="error_price_invalid">Ungültiger Preis</string>
+    <string name="error_price_required">Preis ist erforderlich</string>
+
+    <!-- Field labels -->
+    <string name="label_asking_price">Wunschpreis</string>
+    <string name="label_brand">Marke</string>
+    <string name="label_care">Pflege</string>
+    <string name="label_category">Kategorie</string>
+    <string name="label_color">Farbe</string>
+    <string name="label_compartment">Bereich</string>
+    <string name="label_condition">Zustand</string>
+    <string name="label_currency">Währung</string>
+    <string name="label_exit_date">Ausgangsdatum</string>
+    <string name="label_family">Familie</string>
+    <string name="label_kind">Art</string>
+    <string name="label_location">Ort</string>
+    <string name="label_material">Material</string>
+    <string name="label_name_required">Name *</string>
+    <string name="label_notes">Notizen</string>
+    <string name="label_purchase_date">Kaufdatum</string>
+    <string name="label_purchase_place">Kaufort</string>
+    <string name="label_purchase_price">Kaufpreis</string>
+    <string name="label_quantity">Anzahl</string>
+    <string name="label_sale_channel">Verkaufskanal</string>
+    <string name="label_sale_date">Verkaufsdatum</string>
+    <string name="label_sale_price">Verkaufspreis</string>
+    <string name="label_seasons">Jahreszeiten</string>
+    <string name="label_season_singular">Jahreszeit</string>
+    <string name="label_size">Größe</string>
+    <string name="label_status">Status</string>
+    <string name="label_wardrobe">Schrank</string>
+    <string name="format_date_hint">JJJJ-MM-TT</string>
+    <string name="photo_count_format">%1$d / %2$d</string>
+    <string name="field_name_placeholder">z. B. grauer Pullover</string>
+    <string name="field_brand_placeholder">z. B. Zara</string>
+    <string name="field_size_placeholder">z. B. M</string>
+    <string name="field_color_placeholder">z. B. Grau</string>
+    <string name="field_material_placeholder">z. B. Baumwolle</string>
+    <string name="field_care_placeholder">z. B. Waschen bei 30 °C</string>
+    <string name="field_notes_placeholder">Bemerkungen, Mängel, Herkunft…</string>
+    <string name="field_purchase_place_placeholder">z. B. Zalando, Flohmarkt</string>
+
+    <!-- Filters -->
+    <string name="filter_all_fem">Alle</string>
+    <string name="filter_all_masc">Alle</string>
+    <string name="filter_label_value">%1$s: %2$s</string>
+
+    <!-- Sorting -->
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="sort_recent">Neueste zuerst</string>
+    <string name="sort_purchase_price_desc">Kaufpreis ↓</string>
+    <string name="sort_asking_price_desc">Wunschpreis ↓</string>
+    <string name="sort_worn_least">Am seltensten getragen</string>
+    <string name="sort_worn_most">Am häufigsten getragen</string>
+    <string name="inventory_sort">Sortieren: %1$s</string>
+
+    <!-- Inventory -->
+    <string name="inventory_title">Inventar</string>
+    <string name="inventory_search_hint">Suchen (Name, Marke, Farbe…)</string>
+    <string name="inventory_count_one">%1$d Kleidungsstück</string>
+    <string name="inventory_count_other">%1$d Kleidungsstücke</string>
+    <string name="inventory_empty_title">Keine Kleidungsstücke</string>
+    <string name="inventory_empty_body">Fügen Sie Ihr erstes Kleidungsstück hinzu, um Ihr Inventar zu beginnen.</string>
+    <string name="inventory_no_results_title">Keine Ergebnisse</string>
+    <string name="inventory_no_results_body">Keine Kleidungsstücke entsprechen diesen Filtern.</string>
+    <string name="item_quantity_badge">×%1$d</string>
+
+    <!-- Item detail -->
+    <string name="item_detail_title">Kleidungsstück-Details</string>
+    <string name="item_not_found">Kleidungsstück nicht gefunden</string>
+    <string name="detail_asking_price_line">Wunschpreis: %1$s</string>
+    <string name="detail_section_exit">Ausgang</string>
+    <string name="detail_section_location">Standort</string>
+    <string name="detail_section_purchase">Kauf</string>
+    <string name="detail_section_sale">Verkauf</string>
+    <string name="detail_section_wear">Tragetagebuch</string>
+    <string name="detail_unplaced">Ohne Standort</string>
+    <string name="wear_today">Heute getragen</string>
+    <string name="wear_marked">Als heute getragen gespeichert</string>
+    <string name="wear_unmarked">Trageeintrag entfernt</string>
+    <string name="wear_count_label">Tragen insgesamt</string>
+    <string name="wear_last">Zuletzt getragen</string>
+    <string name="wear_never">Nie getragen</string>
+    <string name="wear_cost_per_wear">Kosten pro Tragen</string>
+    <string name="wear_count_one">%1$d Tragen</string>
+    <string name="wear_count_other">%1$d Tragen</string>
+    <string name="wear_history_show">Verlauf anzeigen (%1$d)</string>
+    <string name="wear_history_hide">Verlauf ausblenden</string>
+    <string name="delete_item_title">Kleidungsstück löschen?</string>
+    <string name="delete_item_body">Das Kleidungsstück, seine Fotos und sein Tragetagebuch werden endgültig gelöscht.</string>
+    <string name="item_deleted">Kleidungsstück gelöscht</string>
+    <string name="item_saved">Kleidungsstück gespeichert</string>
+    <string name="item_marked_for_sale">Zum Verkauf angeboten</string>
+    <string name="item_marked_sold">Als verkauft markiert</string>
+    <string name="item_marked_gifted">Als verschenkt markiert</string>
+    <string name="item_marked_lost">Als verloren markiert</string>
+    <string name="item_marked_discarded">Als entsorgt markiert</string>
+    <string name="item_restored">Wieder ins Inventar aufgenommen</string>
+    <string name="for_sale_dialog_title">Zum Verkauf anbieten</string>
+    <string name="sold_dialog_title">Als verkauft markieren</string>
+    <string name="sold_price_label">Verkaufspreis (optional)</string>
+    <string name="sold_channel_label">Kanal (WhatsApp, Vinted…)</string>
+    <string name="sold_channel_placeholder">z. B. WhatsApp</string>
+    <string name="share_chooser_title">Kleidungsstück teilen</string>
+    <string name="share_caption_size">Größe %1$s</string>
+    <string name="share_caption_name_brand">%1$s %2$s</string>
+    <string name="share_failed">Keine App zum Teilen verfügbar</string>
+
+    <!-- Item edit -->
+    <string name="edit_item_new_title">Neues Kleidungsstück</string>
+    <string name="edit_item_title">Kleidungsstück bearbeiten</string>
+    <string name="edit_photos_title">Fotos</string>
+    <string name="edit_photos_hint">Das erste Foto wird als Titelbild verwendet.</string>
+    <string name="edit_cover_badge">Titelbild</string>
+    <string name="edit_section_info">Informationen</string>
+    <string name="edit_section_location">Standort</string>
+    <string name="edit_section_purchase">Kauf</string>
+    <string name="edit_section_resale">Wiederverkauf</string>
+    <string name="location_choose_compartment">Bereich wählen</string>
+    <string name="location_no_compartment">Keine Bereiche in diesem Schrank</string>
+    <string name="edit_size_hint">Vorschläge je nach Kategorie</string>
+    <string name="edit_location_hint">Lassen Sie „Ohne Standort“ für ein nicht verstautes Kleidungsstück.</string>
+
+    <!-- Wardrobes -->
+    <string name="wardrobes_title">Schränke</string>
+    <string name="wardrobes_empty_title">Keine Schränke</string>
+    <string name="wardrobes_empty_body">Erstellen Sie einen Schrank, um Ihre Kleidungsstücke zu verstauen.</string>
+    <string name="wardrobes_add">Schrank hinzufügen</string>
+    <string name="wardrobes_unplaced">Ohne Standort</string>
+    <string name="wardrobes_wizard_title">Neuer Schrank</string>
+    <string name="wardrobes_wizard_intro">Erstellen Sie einen Schrank mit vorgefertigten Bereichen.</string>
+    <string name="wardrobes_wizard_zones">Zu erstellende Bereiche</string>
+    <string name="wardrobes_edit_title">Schrank bearbeiten</string>
+    <string name="wardrobes_delete_title">Schrank löschen?</string>
+    <string name="wardrobes_delete_body">„%1$s“ und seine Bereiche werden gelöscht. Zugehörige Kleidungsstücke verlieren ihren Standort.</string>
+    <string name="wardrobes_delete_done_one">Schrank gelöscht, %1$d Kleidungsstück ohne Standort.</string>
+    <string name="wardrobes_delete_done_other">Schrank gelöscht, %1$d Kleidungsstücke ohne Standort.</string>
+    <string name="wardrobes_saved">Schrank gespeichert</string>
+    <string name="compartments_empty">Keine Bereiche</string>
+    <string name="compartment_add_title">Neuer Bereich</string>
+    <string name="compartment_edit_title">Bereich bearbeiten</string>
+    <string name="compartment_saved">Bereich gespeichert</string>
+    <string name="compartment_delete_title">Bereich löschen?</string>
+    <string name="compartment_delete_body">„%1$s“ wird gelöscht. Zugehörige Kleidungsstücke verlieren ihren Standort.</string>
+    <string name="compartments_delete_done_one">Bereich gelöscht, %1$d Kleidungsstück ohne Standort.</string>
+    <string name="compartments_delete_done_other">Bereich gelöscht, %1$d Kleidungsstücke ohne Standort.</string>
+    <string name="field_compartment_name_optional">Name (optional)</string>
+    <string name="field_compartment_name_auto">Leer = automatischer Name</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistiken</string>
+    <string name="stats_kpi_owned">Im Besitz</string>
+    <string name="stats_kpi_for_sale">Zu verkaufen</string>
+    <string name="stats_kpi_sold">Verkauft</string>
+    <string name="stats_kpi_wears">Tragen</string>
+    <string name="stats_value_by_currency">Wert nach Währung</string>
+    <string name="stats_currency_purchase">Kauf</string>
+    <string name="stats_currency_asking">Wunschpreis</string>
+    <string name="stats_currency_sold">Verkäufe</string>
+    <string name="stats_no_values">Keine Beträge erfasst</string>
+    <string name="stats_by_category">Verteilung nach Kategorie</string>
+    <string name="stats_no_categories">Keine Kleidungsstücke im Besitz</string>
+    <string name="stats_most_worn">Top 5 der meistgetragenen</string>
+    <string name="stats_no_most_worn">Keine Tragen erfasst</string>
+    <string name="stats_not_worn_year">Seit 12 Monaten nicht getragen</string>
+    <string name="stats_not_worn_hint">Gute Kandidaten für den Weiterverkauf.</string>
+    <string name="stats_no_not_worn">Alle Kleidungsstücke wurden kürzlich getragen</string>
+    <string name="stats_sales">Verkaufsverlauf</string>
+    <string name="stats_no_sales">Keine Verkäufe erfasst</string>
+    <string name="stats_last_worn">Zuletzt getragen: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_currency_section">Standardwährung</string>
+    <string name="settings_currency_intro">Standardmäßig vorgeschlagene Währung für Preise.</string>
+    <string name="settings_currency_custom_label">Andere Währung</string>
+    <string name="settings_currency_custom_placeholder">JPY</string>
+    <string name="settings_currency_invalid">Ungültiger Währungscode (3 Buchstaben)</string>
+    <string name="settings_currency_saved">Standardwährung gespeichert</string>
+    <string name="settings_theme_section">Darstellung</string>
+    <string name="settings_theme">Design</string>
+    <string name="settings_theme_intro">Wählen Sie das Erscheinungsbild der App.</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Hell</string>
+    <string name="settings_theme_dark">Dunkel</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_french">Français</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_german">Deutsch</string>
+    <string name="settings_language_italian">Italiano</string>
+    <string name="settings_language_spanish">Español</string>
+    <string name="settings_backup_section">Sicherung</string>
+    <string name="settings_backup_intro">Exportieren oder stellen Sie alle Ihre Daten in einer lokalen ZIP-Datei wieder her.</string>
+    <string name="settings_export_button">Sicherung exportieren</string>
+    <string name="settings_import_button">Sicherung importieren</string>
+    <string name="settings_exporting">Wird exportiert…</string>
+    <string name="settings_importing">Wird importiert…</string>
+    <string name="settings_export_done">Sicherung exportiert</string>
+    <string name="settings_import_done">Sicherung importiert</string>
+    <string name="settings_import_confirm_title">Sicherung wiederherstellen?</string>
+    <string name="settings_import_confirm_body">Alle lokalen Daten werden durch den Inhalt der Sicherung ersetzt. Diese Aktion kann nicht rückgängig gemacht werden.</string>
+    <string name="settings_import_confirm_action">Ersetzen</string>
+    <string name="settings_import_hint">Der Import ersetzt alle lokalen Daten.</string>
+    <string name="settings_about_section">Über</string>
+    <string name="settings_about_intro">Lokale Offline-Verwaltung Ihrer Garderobe.</string>
+    <string name="settings_about_version">Version %1$s</string>
+    <string name="settings_about_license">Lizenz AGPL-3.0</string>
+    <string name="settings_about_privacy">Keine Datensammlung, keine Werbung, funktioniert offline.</string>
+    <string name="settings_repo_button">Quellcode</string>
+    <string name="settings_support_section">Armarium unterstützen</string>
+    <string name="settings_support_intro">Armarium ist kostenlos und Open Source. Sie können die Entwicklung unterstützen.</string>
+    <string name="settings_support_button">Armarium unterstützen</string>
+    <string name="settings_browser_error">Kein Browser verfügbar</string>
+</resources>

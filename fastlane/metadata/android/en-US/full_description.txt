@@ -12,4 +12,4 @@ Armarium is a standalone wardrobe manager for Android: know what you own, what i
 
 Your data stays on your phone. No ads, no analytics, no account, no tracking, and Android backup is disabled. The app does not request the Internet permission, so it cannot reach the network.
 
-Languages: French (default) and English; German, Italian and Spanish planned before 1.0.0. Light, dark or system theme. Open source under AGPL-3.0-only.
+Languages: French (default), English, German, Italian and Spanish, with an in-app language selector. Light, dark or system theme. Open source under AGPL-3.0-only.
